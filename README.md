@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 This project was built with [Lovable](https://lovable.dev).
@@ -27,3 +28,6 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+=======
+# idigitalpreneur-demo
+>>>>>>> 09098771743b9dcf4b8d0c5bd54d9dfd0ab956bb
